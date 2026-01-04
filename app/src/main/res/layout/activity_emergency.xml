@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@color/white"
+    tools:context=".EmergencyActivity">
+
+    <ImageView
+        android:id="@+id/imgBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@drawable/ic_arrow_back"
+        app:tint="@color/black"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:contentDescription="Back"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_centerInParent="true"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Emergency Options"
+            android:textSize="28sp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/poppins_bold"
+            android:layout_marginBottom="40dp"/>
+
+        <TextView
+            android:id="@+id/btnCallPolice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Call Police (15)"
+            android:background="@drawable/rounded_pink_bg"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:padding="16dp"
+            android:textSize="18sp"
+            android:fontFamily="@font/poppins_bold"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/btnCallAmbulance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Call Ambulance (1122)"
+            android:background="@drawable/rounded_pink_bg"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:padding="16dp"
+            android:textSize="18sp"
+            android:fontFamily="@font/poppins_bold"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/btnShareRideStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Share Ride Status"
+            android:background="@drawable/rounded_white_border_bg"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:padding="16dp"
+            android:textSize="18sp"
+            android:fontFamily="@font/poppins_bold"/>
+    </LinearLayout>
+
+</RelativeLayout>

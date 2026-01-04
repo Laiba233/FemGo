@@ -1,0 +1,42 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base Application Theme -->
+    <style name="Base.Theme.Femgoproject" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- App Colors -->
+        <item name="colorPrimary">@color/femgo_pink</item>
+        <item name="colorSecondary">@color/femgo_brown</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">@color/femgo_bg</item>
+
+        <!-- Default text color -->
+        <item name="android:textColor">@android:color/black</item>
+
+        <!-- Default font -->
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="fontFamily">@font/poppins_regular</item>
+
+        <!-- Button / Toolbar styles -->
+        <item name="android:buttonStyle">@style/Widget.Material3.Button</item>
+        <item name="android:toolbarStyle">@style/Widget.Material3.Toolbar</item>
+    </style>
+
+    <!-- App Theme -->
+    <style name="Theme.Femgoproject" parent="Base.Theme.Femgoproject" />
+
+    <!-- ✅ No Action Bar Theme (needed by Splash, Login, Main) -->
+    <style name="Theme.Femgoproject.NoActionBar" parent="Theme.Femgoproject">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Bold Text Style -->
+    <style name="TextBold">
+        <item name="android:fontFamily">@font/poppins_bold</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

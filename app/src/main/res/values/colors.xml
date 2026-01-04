@@ -1,0 +1,25 @@
+<resources>
+    <!-- 🌸 FEMGO Brand Colors -->
+    <color name="femgo_pink">#E91E63</color>     <!-- FEM Text / Primary -->
+    <color name="femgo_brown">#5A3D2B</color>   <!-- GO Text / Secondary -->
+    <color name="femgo_bg">#FCE9E4</color>      <!-- Light Peach Background -->
+    <color name="femgo_text">#000000</color>    <!-- General Text -->
+
+    <!-- 🎨 Material Accent Colors -->
+    <color name="femgo_accent">#FFB6C1</color>  <!-- Light pink accent for highlights -->
+    <color name="femgo_bg_header_transparent">#A3FCE9E4</color>
+    <color name="femgo_surface">#FFF5F2</color> <!-- Card / Surface background -->
+
+    <!-- 🩶 Neutral Colors (for buttons, borders, etc.) -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#A4A2A2</color>
+    <color name="gray_dark">#757575</color>
+
+    <!-- 💡 Status Bar & Toolbar Colors -->
+    <color name="femgo_statusbar">#D81B60</color> <!-- Slightly darker pink -->
+    <color name="femgo_toolbar_bg">#FAD1CF</color> <!-- Soft peach-pink mix -->
+
+    <color name="green_check">#4CAF50</color> <color name="gray_lighter">#F5F5F5</color>
+
+</resources>

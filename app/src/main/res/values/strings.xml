@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">femgoproject</string>
+    <string name="home">Home</string>
+    <string name="rides">Rides</string>
+    <string name="chat">Chat</string>
+    <string name="profile">Profile</string>
+        <string name="map_background_desc">Map Background Placeholder</string>
+        <string name="city_name">Islamabad</string>
+        <string name="welcome_message">Good Morning, Laiba</string>
+        <string name="safety_message">Your safety, comfort, and confidence on every ride</string>
+        <string name="search_placeholder">Where would you like to go?</string>
+        <string name="ride_now">Ride Now</string>
+        <string name="schedule_ride">Schedule Ride</string>
+        <string name="for_a_friend">For a Friend</string>
+        <string name="verified_drivers_title">Verified Female Drivers Only</string>
+        <string name="verified_drivers_subtitle">Every driver is verified for your safety and peace of mind.</string>
+        <string name="learn_more">Learn More</string>
+
+        <string name="nav_home">Home</string>
+        <string name="nav_rides">Rides</string>
+        <string name="nav_chat">Chat</string>
+        <string name="nav_profile">Profile</string>
+    <string name="book_ride_title">BOOK YOUR RIDE</string>
+    <string name="current_location_placeholder">Current Location</string>
+    <string name="enter_destination_placeholder">Enter your Destination</string>
+    <string name="choose_vehicle_title">Choose vehicle Type</string>
+    <string name="vehicle_mini">Mini</string>
+    <string name="vehicle_go">Go</string>
+    <string name="vehicle_premium">Premium</string>
+    <string name="estimated_fare_title">Estimated Fare</string>
+    <string name="estimated_fare_amount">RS. 450</string>
+    <string name="confirm_ride">CONFIRM RIDE</string>
+    <string name="safe_pickup_title">Safe Pickup &amp; Drop Zones</string>
+    <string name="verified_safe_zone">Verified Safe Zone</string>
+    <string name="pickup_label">Pickup</string>
+    <string name="drop_label">Drop</string>
+    <string name="select_safe_zone">Select from Safe Zone</string>
+    <string name="enter_manually">Enter manually</string>
+    <string name="use_nearest_safe_zone">Use Nearest Safe Zone</string>
+    <string name="recommended_for_night_rides">Recommended for night rides</string>
+    <string name="safe_zone_verification_message">All Safe Zones are verified by local authorities and community members.</string>
+    <string name="finding_driver_title">Finding a Driver...</string>
+    <string name="finding_driver_subtitle">Please wait while we find a verified female driver near you.</string>
+    <string name="searching_nearby_drivers">Searching nearby female drivers...</string>
+    <string name="cancel_ride_request">Cancel Ride Request</string>
+
+    <string name="search_failed">No drivers found nearby. Please try again.</string>
+    <string name="driver_found">Driver Assigned! Confirming details.</string>
+    <string name="ride_in_progress_title">RIDE IN PROGRESS</string>
+    <string name="driver_on_its_way">A verified Driver is on its way</string>
+    <string name="emergency">Emergency</string>
+    <string name="call">Call</string>
+    <string name="chat1">Chat</string>
+    <string name="cancel_ride">Cancel Ride</string>
+    <string name="end_ride">END RIDE</string>
+
+    <string name="ride_completed_title">RIDE COMPLETED</string>
+    <string name="ride_completed_subtitle">Hope you had a safe and comfortable journey</string>
+    <string name="total_fare_label">Total Fare</string>
+    <string name="distance_label">Distance</string>
+    <string name="time_label">Time</string>
+    <string name="cash">Cash</string>
+    <string name="card">Card</string>
+    <string name="wallet">Wallet</string>
+    <string name="rate_your_driver">Rate Your Driver</string>
+    <string name="done">Done</string>
+    <string name="rate_driver_prompt">How was your driver?</string>
+    <string name="submit_rating">SUBMIT RATING</string>
+
+    <string name="driver_arrived_start_ride">DRIVER HAS ARRIVED. START RIDE</string>
+</resources>

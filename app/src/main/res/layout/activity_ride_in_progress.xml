@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".RideInProgressActivity">
+
+    <ImageView
+        android:id="@+id/map_view_live"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/placeholder_map"
+        android:scaleType="centerCrop"
+        android:contentDescription="Live map showing ride route"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+    <LinearLayout
+        android:id="@+id/headerContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="48dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:background="#80FFFFFF"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/imgBack"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/black"
+            android:contentDescription="Back"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvRideStatusTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins_bold"
+            android:text="@string/ride_in_progress_title"
+            android:textColor="@color/black"
+            android:textSize="24sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/driver_on_its_way"
+            android:textColor="@color/gray_dark"
+            android:textSize="14sp"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_marginBottom="16dp"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/btnEmergencyTop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:text="@string/emergency"
+        android:gravity="center"
+        android:padding="16dp"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:fontFamily="@font/poppins_bold"
+        android:background="@drawable/rounded_red_bg"
+        app:layout_constraintTop_toBottomOf="@id/headerContainer"
+        android:layout_marginTop="16dp"/>
+
+
+    <!-- *************************************************** -->
+    <!-- *** YAHAN TABDEELI KI GAYI HAI *** -->
+    <!-- 'app:layout_constraintBottom_toTopOf' ko 'app:layout_constraintBottom_toBottomOf' se badal diya gaya hai -->
+    <!-- *************************************************** -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/driver_info_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="16dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp"
+        android:background="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@color/white">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <ImageView
+                    android:id="@+id/driver_pic"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:src="@drawable/ic_driver_pic_placeholder"
+                    android:background="@drawable/rounded_profile_bg"
+                    android:contentDescription="Driver profile picture"
+                    android:layout_marginEnd="16dp"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/tvDriverName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sana Malik"
+                        android:textColor="@color/black"
+                        android:textSize="20sp"
+                        android:fontFamily="@font/poppins_bold"/>
+                    <TextView
+                        android:id="@+id/tvCarDetails"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Honda City-ABC-123"
+                        android:textColor="@color/gray_dark"
+                        android:textSize="16sp"
+                        android:fontFamily="@font/poppins_regular"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="24dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginEnd="30dp">
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/ic_clock"
+                        app:tint="@color/femgo_pink"
+                        android:layout_marginEnd="8dp"/>
+                    <TextView
+                        android:id="@+id/tvArrivalTime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="4 mins"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:fontFamily="@font/poppins_bold"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/ic_star"
+                        app:tint="@color/femgo_pink"
+                        android:layout_marginEnd="8dp"/>
+                    <TextView
+                        android:id="@+id/tvDriverRating"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="4.8"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:fontFamily="@font/poppins_bold"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="2"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:id="@+id/btnCall"
+                    style="@style/ActionButtonStyleSmall"
+                    android:text="@string/call"
+                    android:background="@drawable/rounded_pink_bg"/>
+
+                <TextView
+                    android:id="@+id/btnChat"
+                    style="@style/ActionButtonStyleSmall"
+                    android:text="@string/chat"
+                    android:background="@drawable/rounded_pink_bg"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btnCancelRide"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/end_ride"
+                android:gravity="center"
+                android:padding="16dp"
+                android:textColor="@color/femgo_pink"
+                android:textSize="18sp"
+                android:fontFamily="@font/poppins_bold"
+                android:background="@drawable/rounded_outline_bg"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- *************************************************** -->
+    <!-- *** BOTTOM NAVIGATION BAR YAHAN SE HATA DIYA GAYA HAI *** -->
+    <!-- *************************************************** -->
+
+</androidx.constraintlayout.widget.ConstraintLayout>
